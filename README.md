@@ -1,3 +1,4 @@
+## Status: MVP / Proof of Concept
 # NetOps Intelligence Agent
 
 **AI decision-support system** that analyzes ITSM incident data to generate explainable infrastructure recommendations under operational constraints.
